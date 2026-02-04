@@ -1,6 +1,6 @@
 # PROJECT: INSTITUTION OPERATING SYSTEM (IOS)
 
-**Platform:** Hybrid (Web & App functioning on the same database).
+**Platform:** Hybrid (Web  & App functioning on the same database).
 
 ---
 
